@@ -1,0 +1,15 @@
+# Build output
+**/target/
+/output/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Local AWS configuration and deployment state (never commit)
+scripts/config.sh
+scripts/*.id
+scripts/*.dns
+*.pem
+.env
